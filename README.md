@@ -4,4 +4,17 @@
 
 <img width="600" height="450" alt="RB_BOCThumb" src="https://github.com/user-attachments/assets/3acef936-bb8b-46a4-971d-c81b32fdc526" />
 
+hi im kim / drone! im a 18 y/o disabled plural prof artist who resides in maine :) i love talking about my beloved albums and my ocs! i love interacting with others, although i can act unstable or reserved when talking about fandoms near and dear to me or just in general. 
+
+i really like dashbored and psychopomp and radiohead and boards of canada and also i am a butch lesbian objectum aro freak who has kindness in its heart.
+
+if you know me from twitter tell me before you int with me.... i get nervous and paranoid quickly!!
+
+
+
+V-- mmmmy wife... smiles so smeetly... --V
+
+<img width="480" height="480" alt="UAAAAAAAAAAAGGGGGGGGGGHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH" src="https://github.com/user-attachments/assets/3e5f10ff-6240-48fe-987f-e00dfa94683e" />
+
+
 </div>
