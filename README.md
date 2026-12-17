@@ -29,7 +29,7 @@
 
 hi im kim / drone! im a 18 y/o disabled plural prof artist who resides in maine :) i love talking about my beloved albums and my ocs! i love interacting with others, although i can act unstable or reserved when talking about fandoms near and dear to me or just in general.
 
-if you know me from twitter tell me before you int with me.... i get nervous and paranoid quickly!!
+if u wanna see my art the best places to go are my twitter and toyhouse which are linked on the sidebar thingy. if you know me from twitter tell me before you int with me.... i get nervous and paranoid quickly!!
 
 
 <img width="592" height="20" alt="tumblr_3e4561c2320b610a3101a84367ab2c6a_10006206_640" src="https://github.com/user-attachments/assets/d92d720f-a54a-426b-b8ac-e5ab55a4f292" />
@@ -52,6 +52,5 @@ most of the time i'm on here to people watch while working on something offtab ^
 V-- mmmmy wife... smiles so smeetly... --V
 
 <img width="480" height="480" alt="UAAAAAAAAAAAGGGGGGGGGGHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH" src="https://github.com/user-attachments/assets/3e5f10ff-6240-48fe-987f-e00dfa94683e" />
-
 
 </div>
