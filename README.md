@@ -36,7 +36,11 @@ if you know me from twitter tell me before you int with me.... i get nervous and
 
 
 
-i really like dashbored and psychopomp and radiohead and boards of canada. even though i am a system you don't have to worry about any of us having touch triggers or being offended by anything, we really dont care. most of the time im on here to peoplewatch while working on something offtab ^_^.
+i really like dashbored and psychopomp and radiohead and boards of canada. 
+
+even though i am a system you don't have to worry about any of us having touch triggers or being offended by anything, we really don't care. the only thing that will actually bother me is religious talk because of my ocd and psychotic breaks.
+
+most of the time i'm on here to people watch while working on something offtab ^_^. people might have me blocked because i used to be a heavy arguer but i am not like that anymore at all. 
 
 
 <img width="592" height="20" alt="tumblr_3e4561c2320b610a3101a84367ab2c6a_10006206_640" src="https://github.com/user-attachments/assets/17adfd67-da02-46e8-971b-55756d94e818" />
