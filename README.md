@@ -21,6 +21,7 @@
 
 
 
+<img width="592" height="20" alt="tumblr_3e4561c2320b610a3101a84367ab2c6a_10006206_640" src="https://github.com/user-attachments/assets/12abbbb1-e76b-4500-a319-25cea93ebf5d" />
 
 
 
@@ -30,7 +31,16 @@ hi im kim / drone! im a 18 y/o disabled plural prof artist who resides in maine 
 
 if you know me from twitter tell me before you int with me.... i get nervous and paranoid quickly!!
 
-i really like dashbored and psychopomp and radiohead and boards of canada and also i am a butch lesbian objectum aro freak who has kindness in its heart.
+
+<img width="592" height="20" alt="tumblr_3e4561c2320b610a3101a84367ab2c6a_10006206_640" src="https://github.com/user-attachments/assets/d92d720f-a54a-426b-b8ac-e5ab55a4f292" />
+
+
+
+i really like dashbored and psychopomp and radiohead and boards of canada. even though i am a system you don't have to worry about any of us having touch triggers or being offended by anything, we really dont care. most of the time im on here to peoplewatch while working on something offtab ^_^.
+
+
+<img width="592" height="20" alt="tumblr_3e4561c2320b610a3101a84367ab2c6a_10006206_640" src="https://github.com/user-attachments/assets/17adfd67-da02-46e8-971b-55756d94e818" />
+
 
 
 
